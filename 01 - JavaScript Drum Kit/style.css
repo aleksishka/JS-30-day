@@ -24,7 +24,11 @@ body,html {
   margin: 1rem;
   font-size: 1.5rem;
   padding: 1rem .5rem;
+<<<<<<< HEAD
   transition: all .07s ease;
+=======
+  transition: all 0.07s ease;
+>>>>>>> 5687e9b1c2a5b1c184ab43d127b24b9edeba4b00
   width: 10rem;
   text-align: center;
   color: white;
